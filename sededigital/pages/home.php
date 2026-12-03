@@ -3,7 +3,7 @@
         <div class="row banner-text">
             <div class="col-md-8 col-lg-8 hidden-xs hidden-sm">
                 <h1 class="iq-font-white iq-tw-8 animated fadeInLeft"><small class="iq-font-white iq-tw-6"><b class="iq-font-white">&#9679;</b> Tú lo imaginas nosotros lo creamos.
-                    </small>COVENANT SOFTWARE</h1>
+                    </small>ALANKALEPDEV</h1>
                 <!-- <a class="button bt-white iq-mr-15" href="# "> <i class="ion-earth"></i> Websites</a> -->
                 <a class="button bt-white" href="#contact-us"> <i class="ion-code-working"></i> Conectar ahora!</a>
             </div>

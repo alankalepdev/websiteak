@@ -5,7 +5,7 @@
                 <div class="heading-title">
                     <h2 class="title iq-tw-6">Conoce a nuestro equipo</h2>
                     <div class="divider"></div>
-                    <p>Deseas colaborar con nosotros en este proyecto?. Solo tendremos <b>10 colaboradores</b> para esta sede digital y de los cuales tu podrias formar parte de la familia <b>covenantsoftware</b>.</p>
+                    <p>Deseas colaborar con nosotros en este proyecto?. Solo tendremos <b>10 colaboradores</b> para esta sede digital y de los cuales tu podrias formar parte de la familia <b>AlanKalepDev</b>.</p>
                     <a class="button" href="https://wa.me/5214401406320/?text=Estoy interesad@ en mi sede digital"
                     target="_blank" >Contactanos</a>
                 </div>

@@ -62,6 +62,7 @@ class SEOConfig {
                 "https://www.instagram.com/alankalepdev",
                 "https://www.linkedin.com/in/alan-gutierrez-6a2388129/",
                 "https://www.tiktok.com/@alankalepdev",
+                "https://x.com/alankalepdev",
                 "https://github.com/alankalepdev"
             ],
             "address" => [
@@ -100,7 +101,11 @@ class SEOConfig {
             $baseStructuredData["alternateName"] = "Alan Kalep Developer";
             $baseStructuredData["priceRange"] = "$$";
             $baseStructuredData["telephone"] = "+52-444-124-0916";
-            $baseStructuredData["email"] = "alan_isgure@hotmail.com";
+            $baseStructuredData["email"] = "contacto@alankalepdev.com";
+            $baseStructuredData["contactPoint"] = [
+                ["@type" => "ContactPoint", "telephone" => "+52-444-124-0916", "contactType" => "customer service", "areaServed" => "MX", "availableLanguage" => "Spanish"],
+                ["@type" => "ContactPoint", "telephone" => "+52-440-140-6320", "contactType" => "sales", "areaServed" => "MX", "availableLanguage" => "Spanish"]
+            ];
             $baseStructuredData["areaServed"] = [
                 ["@type" => "City", "name" => "San Luis Potosí"],
                 ["@type" => "Country", "name" => "México"]

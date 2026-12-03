@@ -3,7 +3,7 @@
         <div class="row">
             <div class="col-sm-12">
                 <div class="heading-title">
-                    <h2 class="title iq-tw-6">Covenant Software</h2>
+                    <h2 class="title iq-tw-6">AlanKalepDev</h2>
                     <div class="divider"></div>
                     <p>Es un empresa 100% Potosina la cual tiene como objetivo dar servicios de calidad como: Desarrollo Software, Páginas Web, Aplicaciones Móviles, Asesorías de Marketing Digital. El uso de tecnologías de vanguardia que constantemente
                         cambian, garantiza que las ideas de nuestros clientes y las nuestras se vean reflejadas en nuestros servicios.
@@ -16,7 +16,7 @@
                 <div class="iq-fancy-box text-left">
                     <img src="assets/img/about/aplicaciones-escalables.png" alt="#">
                     <h4 class="iq-tw-6">Aplicaciones escalables</h4>
-                    <p>La forma de desarrollar en covenant se basa en mantener un código limpio y estructurado, mejorando la rapidez de los procesos, adaptables para que puedan ser escalables.</p>
+                    <p>La forma de desarrollar en AlanKalepDev se basa en mantener un código limpio y estructurado, mejorando la rapidez de los procesos, adaptables para que puedan ser escalables.</p>
                     <!-- <p>Cada proyecto se desarrolla de tal manera que pueda crecer conforme los requerimientos de cada empresa</p> -->
                 </div>
             </div>
@@ -24,7 +24,7 @@
                 <div class="iq-fancy-box text-left">
                     <img src="assets/img/about/desarrollo-software.png" alt="#">
                     <h4 class="iq-tw-6">Creación</h4>
-                    <p>La manera de programar en Covenant se basa en mantener un código limpio y estructurado lo cual mejora la rapidez del flujo funcional de los procesos.</p>
+                    <p>La manera de programar en AlanKalepDev se basa en mantener un código limpio y estructurado lo cual mejora la rapidez del flujo funcional de los procesos.</p>
                 </div>
             </div>
             <div class="col-sm-12 col-md-4 re-mt-30">

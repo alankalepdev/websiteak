@@ -83,7 +83,8 @@
                         </div>
                         <div class="fancy-content">
                             <h5 class="iq-tw-6">Telefono</h5>
-                            <span class="lead iq-tw-6">444 415 9786</span>
+                            <span class="lead iq-tw-6">444 124 0916</span>
+                            <span>WhatsApp: 440 140 6320</span>
                             <p class="iq-mb-0">Lun-Vie 9:00am - 6:00pm</p>
                         </div>
                     </div>
@@ -95,8 +96,8 @@
                         </div>
                         <div class="fancy-content">
                             <h5 class="iq-tw-6">Correo</h5>
-                            <span class="lead iq-tw-6">alan.gutierrez</span>
-                            <span>@covenantsoftware.mx</span>
+                            <span class="lead iq-tw-6">contacto</span>
+                            <span>@alankalepdev.com</span>
                         </div>
                     </div>
                 </div>
@@ -112,14 +113,15 @@
         <div class="container">
             <div class="row">
                 <div class="col-sm-6">
-                    <div class="footer-copyright iq-pt-10">© Copyright 2021 Developed by <a target="_blank" href="https://covenantsoftware.mx/">Covenant Software</a>.</div>
+                    <div class="footer-copyright iq-pt-10">© Copyright 2026 Developed by <a target="_blank" href="https://www.alankalepdev.com/">AlanKalepDev</a>.</div>
                 </div>
                 <div class="col-sm-6">
                     <ul class="info-share">
-                        <li><a href="https://www.instagram.com/covenantsoftware/"><i class="fa-brands fa-instagram"></i></a></li>
-                        <li><a href="https://www.facebook.com/covenantsoftware"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="https://www.instagram.com/alankalepdev"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="https://www.facebook.com/alankalepdev"><i class="fa-brands fa-facebook"></i></a></li>
                         <!-- <li><a href="javascript:void(0)"><i class="fa fa-google"></i></a></li> -->
-                        <li><a href="https://www.linkedin.com/company/covenant-software/"><i class="fa-brands fa-linkedin"></i></a></li>
+                        <li><a href="https://www.tiktok.com/@alankalepdev"><i class="fa-brands fa-tiktok"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/alan-gutierrez-6a2388129/"><i class="fa-brands fa-linkedin"></i></a></li>
                     </ul>
                 </div>
             </div>

@@ -258,7 +258,7 @@
                             <div class="icon-box">
                                 <img src="assets/images/icon-mail.svg" alt="">
                             </div>
-                            <a href="mailto:alan_isgure@hotmail.com"><span>Email:</span> alan_isgure@hotmail.com</a>
+                            <a href="mailto:contacto@alankalepdev.com"><span>Email:</span> contacto@alankalepdev.com</a>
                         </div>
                     </div>
                 </div>

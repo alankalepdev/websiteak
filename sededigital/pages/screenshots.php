@@ -4,9 +4,9 @@
             <div class="col-md-6 text-left iq-ptb-80 green-bg">
                 <div class="iq-app-info">
                     <h2 class="heading-left iq-font-white white iq-tw-6 ">App Screenshots</h2>
-                    <div class="lead iq-tw-6 iq-mb-20">Desde esta galería de fotos puedes hacerte una idea de lo que covenant puede hacer por ti.</div>
+                    <div class="lead iq-tw-6 iq-mb-20">Desde esta galería de fotos puedes hacerte una idea de lo que AlanKalepDev puede hacer por ti.</div>
                     <h4 class="iq-mt-50 iq-font-white iq-tw-6 iq-mb-15">Diseño impresionante</h4>
-                    <p class="">Covenant Software se mantiene bajo estándares de calidad en todos sus aspectos desde la parte visual creando aplicaciones adaptables a cualquier dispositivo móvil, hasta en su programación, generando sistemas robustos mejorando
+                    <p class="">AlanKalepDev se mantiene bajo estándares de calidad en todos sus aspectos desde la parte visual creando aplicaciones adaptables a cualquier dispositivo móvil, hasta en su programación, generando sistemas robustos mejorando
                         el desempeño de tu organización.</p>
                 </div>
             </div>

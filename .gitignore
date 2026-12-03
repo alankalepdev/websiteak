@@ -8,3 +8,7 @@ include/db.php
 .env.local
 .env.production
 .env2
+
+# Credenciales SMTP de Sede Digital
+sededigital/models/constants.php
+sededigital/include/constants.php

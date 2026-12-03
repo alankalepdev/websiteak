@@ -9,12 +9,13 @@
                             <!-- Footer About Start -->
                             <div class="footer-about">
                                 <figure>
-                                    <img src="assets/images/logodeveloper-chico.png"  width="124" height="48" alt="Logo CovenantSoftware">
+                                    <img src="assets/images/logodeveloper-chico.png"  width="124" height="48" alt="Logo AlanKalepDev">
                                 </figure>
                                 <p>Desarrollamos tus ideas!</p>
                                 <ul>
-                                    <li><a href="#">contacto@alankalepdev.com</a></li>
-                                    <li><a href="#">(+52) 440 140 6320</a></li>
+                                    <li><a href="mailto:contacto@alankalepdev.com">contacto@alankalepdev.com</a></li>
+                                    <li><a href="tel:+524441240916">(+52) 444 124 0916</a></li>
+                                    <li><a href="https://wa.me/5214401406320" target="_blank">WhatsApp: (+52) 440 140 6320</a></li>
                                 </ul>
                             </div>
                             <!-- Footer About End -->

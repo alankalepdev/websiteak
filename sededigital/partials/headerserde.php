@@ -12,7 +12,7 @@
                                 <span class="icon-bar"></span>
                                 <span class="icon-bar"></span>
                             </button>
-                            <a class="navbar-brand" target="_blank" href="https://covenantsoftware.mx/">
+                            <a class="navbar-brand" target="_blank" href="https://www.alankalepdev.com/">
                                 <img src="assets/img/software.png" alt="software">
                             </a>
                         </div>
@@ -20,7 +20,7 @@
                         <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
                             <ul class="nav navbar-nav navbar-right" id="top-menu">
                                 <li class="active"><a href="#iq-home">Inicio</a></li>
-                                <!-- <li><a target="_blank" href="https://www.covenantsoftware.mx/">Página principal</a></li> -->
+                                <!-- <li><a target="_blank" href="https://www.alankalepdev.com/">Página principal</a></li> -->
                                 <li><a href="#about-us">Acerca de</a></li>
                                 <li><a href="#features">Características</a></li>
                                 <li><a href="#screenshots">Screenshots</a></li>

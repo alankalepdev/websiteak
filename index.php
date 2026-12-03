@@ -52,7 +52,7 @@ $menuHelper = new MenuHelper($currentPage);
     <meta name="twitter:image" content="<?php echo $seoData['og_image']; ?>">
     
     <!-- Additional SEO Meta Tags -->
-    <meta property="article:author" content="https://www.facebook.com/covenantsoftware">
+    <meta property="article:author" content="https://www.facebook.com/alankalepdev">
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
     <meta name="author" content="Alan Kalep">
     <meta name="geo.region" content="MX-SLP">

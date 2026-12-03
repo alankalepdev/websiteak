@@ -82,9 +82,9 @@
                             <!-- Explore Item Content Start -->
                             <div class="explore-item-tags wow fadeInUp" data-wow-delay="0.25s">
                                 <ul>
-                                    <li><a href="#" class="btn-default">Instagram</a></li>
-                                    <li><a href="#" class="btn-default">Tiktok</a></li>
-                                    <li><a href="#" class="btn-default">contacto</a></li>
+                                    <li><a href="https://www.instagram.com/alankalepdev" target="_blank" class="btn-default">Instagram</a></li>
+                                    <li><a href="https://www.tiktok.com/@alankalepdev" target="_blank" class="btn-default">Tiktok</a></li>
+                                    <li><a href="#contact" class="btn-default">contacto</a></li>
                                 </ul>
                             </div>
                             <!-- Explore Item Content End -->

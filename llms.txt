@@ -47,8 +47,10 @@ PHP, Laravel, Python, FastAPI, JavaScript, Vue.js, Docker, Nginx, MySQL, Postgre
 ## Contacto
 
 - **Web:** https://www.alankalepdev.com
-- **WhatsApp:** https://wa.me/5214401406320
-- **Correo:** alan_isgure@hotmail.com
+- **Teléfono (principal):** +52 444 124 0916
+- **WhatsApp:** +52 440 140 6320 — https://wa.me/5214401406320
+- **Correo:** contacto@alankalepdev.com
+- **Redes sociales:** @alankalepdev (Instagram, Facebook, TikTok, X)
 - **LinkedIn:** https://www.linkedin.com/in/alan-gutierrez-6a2388129/
 - **GitHub:** https://github.com/alankalepdev
 - **Ubicación:** San Luis Potosí, SLP, México

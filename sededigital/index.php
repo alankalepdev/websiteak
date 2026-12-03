@@ -5,17 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Covenant Software | Desarrollo de software | Diseño Web | Aplicaciones web | Aplicaciones Móvil | Covenant Software</title>
+    <title>Sede Digital | Desarrollo de software | Diseño Web | Aplicaciones web | AlanKalepDev</title>
     <meta property="og:locale" content="es_MX">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Desarrollo de aplicaciones web, móviles y paginas web | Covenant Software">
-    <!-- <meta property="og:url" content="https://www.alankalpedev.com"> -->
-    <meta property="og:site_name" content="Covenant Software">
-    <meta property="article:author" content="http://www.facebook.com/covenantsoftware">
+    <meta property="og:title" content="Desarrollo de aplicaciones web, móviles y paginas web | AlanKalepDev">
+    <!-- <meta property="og:url" content="https://www.alankalepdev.com"> -->
+    <meta property="og:site_name" content="AlanKalepDev">
+    <meta property="article:author" content="https://www.facebook.com/alankalepdev">
     <meta name="robots" content="index,follow" />
     <meta property="og:description" content="Desarrollo de aplicaciones web, móviles y paginas web | Las 24/7 los 365 dias del año. Aprovecha nuestra promocion 2021, hazlo bien, hazlo con nosotros crea o renueva tu pagina web. | Desarrollo Web">
     <meta name="google-site-verification" content="iMmNn_8bD7X6z4cOqZSRjaa3hKGJr3eXCThcG9TgETw" />
-    <!-- <link rel="canonical" href="https://www.alankalpedev.com"> -->
+    <!-- <link rel="canonical" href="https://www.alankalepdev.com"> -->
     <!-- Favicon -->
     <link rel="shortcut icon" href="assets/img/favicon.png" />
     <!-- Google Fonts -->
